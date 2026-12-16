@@ -1,0 +1,65 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:48:36,410 [    INFO] Validating 30 files
+2026-12-16 02:48:48,700 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:49,540 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:49,903 [    INFO] [1/30] sub-L698/sub-L698_ses-Dendrite1.nwb: 2 issues
+2026-12-16 02:48:50,749 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:50,865 [    INFO] [2/30] sub-L698/sub-L698_ses-Dendrite2.nwb: 2 issues
+2026-12-16 02:48:51,070 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:51,461 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:51,795 [    INFO] [3/30] sub-L831/sub-L831_ses-Dendrite1b.nwb: 2 issues
+2026-12-16 02:48:52,026 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:52,067 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:52,841 [    INFO] [4/30] sub-L731/sub-L731_ses-Dendrite1b.nwb: 2 issues
+2026-12-16 02:48:52,942 [    INFO] [5/30] sub-L698/sub-L698_ses-Dendrite2b.nwb: 2 issues
+2026-12-16 02:48:53,172 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:48:53,798 [    INFO] [6/30] sub-L698/sub-L698_ses-Dendrite2a.nwb: 2 issues
+2026-12-16 02:48:54,600 [    INFO] [7/30] sub-L831/sub-L831_ses-Dendrite1a.nwb: 2 issues
+2026-12-16 02:48:54,728 [    INFO] [8/30] sub-L831/sub-L831_ses-Dendrite2.nwb: 2 issues
+2026-12-16 02:48:54,728 [    INFO] [9/30] sub-l691/sub-l691_ses-dendrite1a.nwb: 1 issue
+2026-12-16 02:48:55,905 [    INFO] [10/30] sub-l691/sub-l691_ses-dendrite1b.nwb: 1 issue
+2026-12-16 02:48:56,524 [    INFO] [11/30] sub-L882/sub-L882_ses-Dendrite5F2.nwb: 2 issues
+2026-12-16 02:48:58,033 [    INFO] [12/30] sub-L882/sub-L882_ses-Dendrite7a.nwb: 2 issues
+2026-12-16 02:48:58,521 [    INFO] [13/30] sub-L882/sub-L882_ses-Dendrite2b.nwb: 2 issues
+2026-12-16 02:48:59,665 [    INFO] [14/30] sub-L882/sub-L882_ses-Dendrite5.nwb: 2 issues
+2026-12-16 02:49:01,865 [    INFO] [15/30] sub-L882/sub-L882_ses-Dendrite5F3.nwb: 2 issues
+2026-12-16 02:49:03,712 [    INFO] [16/30] sub-L882/sub-L882_ses-Dendrite4b.nwb: 2 issues
+2026-12-16 02:49:03,929 [    INFO] [17/30] sub-L882/sub-L882_ses-Dendrite2a.nwb: 2 issues
+2026-12-16 02:49:04,620 [    INFO] [18/30] sub-L882/sub-L882_ses-Dendrite7b.nwb: 2 issues
+2026-12-16 02:49:04,813 [    INFO] [19/30] sub-L882/sub-L882_ses-Dendrite7c.nwb: 2 issues
+2026-12-16 02:49:04,815 [    INFO] [20/30] sub-L882/sub-L882_ses-Dendrite1.nwb: 2 issues
+2026-12-16 02:49:05,679 [    INFO] [21/30] sub-L882/sub-L882_ses-Dendrite4c.nwb: 2 issues
+2026-12-16 02:49:06,094 [    INFO] [22/30] sub-L882/sub-L882_ses-Dendrite6.nwb: 2 issues
+2026-12-16 02:49:07,040 [    INFO] [23/30] sub-L882/sub-L882_ses-Dendrite3b.nwb: 2 issues
+2026-12-16 02:49:09,906 [    INFO] [24/30] sub-L882/sub-L882_ses-Dendrite4a.nwb: 2 issues
+2026-12-16 02:49:12,381 [    INFO] [25/30] sub-L884/sub-L884_ses-Dendrite1a.nwb: 2 issues
+2026-12-16 02:49:13,000 [    INFO] [26/30] sub-L902/sub-L902_ses-Dendrite1.nwb: 2 issues
+2026-12-16 02:49:13,255 [    INFO] [27/30] sub-L902/sub-L902_ses-Dendrite2.nwb: 2 issues
+2026-12-16 02:49:14,072 [    INFO] [28/30] sub-L884/sub-L884_ses-Dendrite1b.nwb: 2 issues
+2026-12-16 02:49:14,210 [    INFO] [29/30] sub-L734/sub-L734_ses-Dendrite1.nwb: 2 issues
+2026-12-16 02:49:14,722 [    INFO] [30/30] sub-L736/sub-L736_ses-Dendrite1.nwb: 2 issues
+2026-12-16 02:49:16,155 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 88
+By severity:
+  ERROR: 28
+  WARNING: 30
+  INFO: 30
+By validator:
+  dandi: 30
+  nwbinspector: 30
+  pynwb: 28
+By standard:
+  DANDI-LAYOUT: 30
+  N/A: 30
+  NWB: 28
+2026-12-16 02:49:16,156 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.48.33Z-3780.log
+2026-12-16 02:49:17,055 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.49.17Z-12069.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
